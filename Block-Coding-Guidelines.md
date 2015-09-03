@@ -1,6 +1,6 @@
 # Purpose
 A block is meant to be a reusable block of code consisting of markup, styles and script. This means (ideally):
-* Everything required for the block to function should reside in the .block file
+* Everything required for the block to function should be scoped to the .block file
 * The block should be able to handle multiple instances of itself
 
 
