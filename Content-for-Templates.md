@@ -10,3 +10,18 @@ Projects:
 
 - T Mart
 -- Marketplace for Squarespace templates. 
+
+
+# Sample website
+## Coffee
+Beans sourcing, roasting techniques, brewing utensils, cafe ambience
+
+## Tour agency
+
+## Architecture
+
+## Dentist
+
+## Music Instrument maker
+
+## Design agency
